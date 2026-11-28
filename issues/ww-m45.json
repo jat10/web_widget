@@ -1,0 +1,14 @@
+{
+  "assignee": "",
+  "blocked_by": [],
+  "blocks": [],
+  "created": "2026-11-28T11:36:19Z",
+  "description": "ZAQ PR6 companion work in zaq-pi3/widget-file-delivery. Extend existing command/sink Runtime session path with widget.file; fresh HTTP-process authentication and existing delivery initialization. No new hook/transport or compile-time host dependency. Recheck cookie widget/page scope, JWT expiry/revocation, runtime generation and current host source authorization. Add focused tests; no new browser E2E until human UX approval. Package publication and immutable host pin remain explicit release gates.",
+  "id": "ww-m45",
+  "labels": [],
+  "priority": 2,
+  "status": "open",
+  "title": "[zaq-pi3.13] Add session-bound delivered-file HTTP API",
+  "type": "task",
+  "updated_at": "2026-11-28T11:36:19Z"
+}
