@@ -1,0 +1,14 @@
+{
+  "assignee": "",
+  "blocked_by": [],
+  "blocks": [],
+  "created": "2026-11-28T11:42:49Z",
+  "description": "Owner ../web_widget, immutable base 42b7ef71fd43bb62562c05e9f29581e8152a89cb. mix q on isolated companion worktree reports lib/web_widget/integration/verified_profile.ex:51 email?/1 and :55 phone?/1 fallback clauses never used, with --warnings-as-errors. That file is unchanged by PR6 companion work. Focused HTTP/JWT/protocol/session/router suite passes 44 tests. Reproduce on clean base before fixing; do not fold unrelated edits into file delivery.",
+  "id": "ww-e4z",
+  "labels": [],
+  "priority": 2,
+  "status": "open",
+  "title": "[ww-m45] Verify warnings-as-errors baseline for verified profile guards",
+  "type": "bug",
+  "updated_at": "2026-11-28T11:42:49Z"
+}
