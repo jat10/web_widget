@@ -6,9 +6,15 @@
   "description": "ZAQ PR6 companion work in zaq-pi3/widget-file-delivery. Extend existing command/sink Runtime session path with widget.file; fresh HTTP-process authentication and existing delivery initialization. No new hook/transport or compile-time host dependency. Recheck cookie widget/page scope, JWT expiry/revocation, runtime generation and current host source authorization. Add focused tests; no new browser E2E until human UX approval. Package publication and immutable host pin remain explicit release gates.",
   "id": "ww-m45",
   "labels": [],
+  "comments": [
+    {
+      "text": "Validation checkpoint: npm test:unit 17 passed; tsc + Vite build passed; focused HTTP/JWT/presentation tests pass (10 latest). Full package suite 370/374 passed; four unchanged subprocess result-text assertions reject successful child ExUnit Result: N passed output, tracked separately. mix q formatting/Credo clean; warnings-as-errors still blocked by unchanged verified_profile email?/phone? clauses (ww-e4z). No existing test behavior changes, browser E2E or publication performed. New route requires established cookie, fresh HTTP-owned signed page-bound session, fixed host command, source-owner read and final Runtime authorization check.",
+      "timestamp": "2026-11-28T12:02:06Z"
+    }
+  ],
   "priority": 2,
   "status": "in_progress",
   "title": "[zaq-pi3.13] Add session-bound delivered-file HTTP API",
   "type": "task",
-  "updated_at": "2026-11-28T11:36:26Z"
+  "updated_at": "2026-11-28T12:02:06Z"
 }
