@@ -10,11 +10,15 @@
     {
       "text": "Validation checkpoint: npm test:unit 17 passed; tsc + Vite build passed; focused HTTP/JWT/presentation tests pass (10 latest). Full package suite 370/374 passed; four unchanged subprocess result-text assertions reject successful child ExUnit Result: N passed output, tracked separately. mix q formatting/Credo clean; warnings-as-errors still blocked by unchanged verified_profile email?/phone? clauses (ww-e4z). No existing test behavior changes, browser E2E or publication performed. New route requires established cookie, fresh HTTP-owned signed page-bound session, fixed host command, source-owner read and final Runtime authorization check.",
       "timestamp": "2026-11-28T12:02:06Z"
+    },
+    {
+      "text": "Corrected implementation complete locally: removed uncommitted FileAPI module and package endpoint tests; restored router.ex, embedding/session.ex and integration/protocol.ex to HEAD (no generic session changes). ZAQ now owns the real HTTP endpoint and authenticates using existing public Runtime APIs. Added file_endpoint_ownership_test across root/custom/scoped mounts to prove no package file route and intact generic session bootstrap. Client uses trusted host download_url verbatim with current bearer/page binding, credentials omit, redirect error and materialized Content-Disposition filename. No widget pathname-based URL construction remains. Validation: 53 focused Elixir tests, 17 Node unit tests and tsc/Vite build pass. Formatting/Credo pass; strict compilation remains blocked by unchanged verified_profile warnings ww-e4z. Source docs and ZAQ issues .13/.16 updated. Publication/pin and full feature acceptance gates remain open; no code commit or publication.",
+      "timestamp": "2026-11-29T10:53:33Z"
     }
   ],
   "priority": 2,
   "status": "in_progress",
   "title": "[ww-m45] Consume ZAQ file API and remove widget-owned endpoint",
   "type": "task",
-  "updated_at": "2026-11-29T10:35:17Z"
+  "updated_at": "2026-11-29T10:53:33Z"
 }
