@@ -18,7 +18,7 @@
     }
   ],
   "priority": 1,
-  "status": "open",
+  "status": "in_progress",
   "title": "[ww-0cz.2] Add widget-scoped authenticated streaming HTTP transport",
   "type": "task",
   "updated_at": "2026-12-01T19:53:05Z"
