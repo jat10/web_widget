@@ -9,9 +9,15 @@
   "id": "ww-0cz.1",
   "labels": [],
   "parent": "ww-0cz",
+  "comments": [
+    {
+      "text": "Verified ZAQ counterpart zaq-n3o.1 is closed with user-approved thin BO route, existing widget token/page_id native POST auth, and explicit test migration approval: \"Approve this test migration; preserve security coverage\". Latest BO instruction preserves existing BO chat testing authentication; no People linkage. Local ZAQ WebBridge streaming path is implemented and tested through actual Engine exact message/source authorization and Storage: 15 focused tests passed (includes request-owned widget source task and authoritative outer completion). Host-only sink is %{owner: HTTP request pid, reference: make_ref()}, derived by Runtime/Protocol after authentication, plus fixed attachment_download Command. Private response.attachment.* frames use per-request direct messaging and ACK, never shared PubSub; session stays request-owned. Source auth once per download (current policy), Session validity before each output chunk; 30s first-byte/idle/read deadline, no total file-size cap. Prepared implementation worktree ../web_widget-zaq-pi3 has same 42b7ef7 base as ../web_widget and existing attachment UI changes; preserving and extending it. Package release/pinning and human UX/E2E gates remain separate.",
+      "timestamp": "2026-12-01T18:45:47Z"
+    }
+  ],
   "priority": 1,
   "status": "open",
   "title": "[ww-0cz.1] Reconcile widget stream contract and ZAQ prerequisite",
   "type": "task",
-  "updated_at": "2026-12-01T17:56:29Z"
+  "updated_at": "2026-12-01T18:45:47Z"
 }
