@@ -9,7 +9,7 @@
   "parent": "ww-0cz",
   "priority": 1,
   "status": "open",
-  "title": "Add widget-scoped authenticated streaming HTTP transport",
+  "title": "[ww-0cz.2] Add widget-scoped authenticated streaming HTTP transport",
   "type": "task",
   "updated_at": "2026-12-01T17:55:22Z"
 }
