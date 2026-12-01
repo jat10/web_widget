@@ -1,6 +1,8 @@
 {
   "assignee": "",
-  "blocked_by": [],
+  "blocked_by": [
+    "ww-0cz.3"
+  ],
   "blocks": [],
   "created": "2026-12-01T17:55:22Z",
   "description": "Functional specifications covered with associated files to edit/add:\nRun package checks and integrated ZAQ streaming acceptance against the intended revision. Produce reviewable release/pin handoff, including exact commit candidate, changed public contracts, capability support and dependency order. Do not publish/commit/push absent explicit authorization. Notify ZAQ package gate through tracker evidence, not external messages. Do not close the overall feature or claim UX/E2E complete. Human UX and consolidated E2E remain zaq-pi3.17/.18; final coordinated review/coverage is zaq-pi3.9/.10.\n\nTests to add before implementation:\nPackage quality/full applicable tests and targeted host integration; slow-consumer/incremental acquisition evidence, binary integrity, authorization revocation, cleanup and continued messaging. Run existing applicable browser checks; new/rewritten E2E waits for UX approval.\n\nBranches/paths validated:\nBoth repositories with real package pin/local approved setup, scope compatibility, source matrix, known environmental/provider limitations disclosed.\n\nMocking plan:\nOnly external APIs mocked; actual provider acceptance reported separately.\n\nDocumentations to update for both code and docs/ related content:\nAdapter docs and release compatibility evidence; reconcile ww-m45 historical ownership directions.\n\nAction reuse assessment:\nVerification/release preparation only; reuse existing validation/build/package hooks. No new executable operation.\n\nExecution handoff: planning only; no application code, commits, pushes, releases or merges are authorized by creating these tickets. Work in the named repository, preserve existing work, and reread its AGENTS.md. ZAQ: docs/WORKFLOW_AGENT.md, docs/exec-plans/PLAN_STRATEGY.md, docs/action-reuse.md, docs/testing-approach.md, docs/documentation.md, docs/conventions.md, docs/code-quality.md and applicable channels/materialization/web-bridge/BO-auth guides. BO changes additionally require DESIGN.md and docs/bo-components.md. Widget: docs/adapter-contract.md, applicable Elixir guidelines, Serena initial instructions and core/frontend memories. Use Serena, Context Mode and bw; validate actual checkout/dependency pins. Read module responsibilities before edits. Immediate unit/integration/property tests precede implementation; new/substantially changed E2E waits for zaq-pi3.17 then zaq-pi3.18. Existing test behavior changes require explicit approval under ZAQ testing policy; never weaken security assertions. Follow each repository validation lifecycle. Missing provider/adapter capabilities must be discovered and tracked before consumers; do not invent unsupported APIs.",
@@ -11,5 +13,5 @@
   "status": "open",
   "title": "[ww-0cz.4] Validate widget streaming compatibility and prepare release handoff",
   "type": "task",
-  "updated_at": "2026-12-01T17:55:22Z"
+  "updated_at": "2026-12-01T17:56:26Z"
 }
