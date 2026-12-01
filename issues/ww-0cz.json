@@ -1,0 +1,14 @@
+{
+  "assignee": "",
+  "blocked_by": [],
+  "blocks": [],
+  "created": "2026-12-01T17:54:59Z",
+  "description": "Companion execution epic for ZAQ streaming replacement, requested 2026-12-01. Coordinate through linked ZAQ epic; no compile-time ZAQ dependency. Preserve Runtime/Session authentication, existing LiveView messaging and host constructor/sink boundary. Package owns thin HTTP/browser transport, ZAQ owns current message/source permission checks. Reconcile ww-m45 and uncommitted ../web_widget-zaq-pi3 work; do not discard attachment UI changes. Shared contract, browser native-save authentication and ZAQ stream bridge must be ready before implementation. Execution handoff: planning only; no application code, commits, pushes, releases or merges are authorized by creating these tickets. Work in the named repository, preserve existing work, and reread its AGENTS.md. ZAQ: docs/WORKFLOW_AGENT.md, docs/exec-plans/PLAN_STRATEGY.md, docs/action-reuse.md, docs/testing-approach.md, docs/documentation.md, docs/conventions.md, docs/code-quality.md and applicable channels/materialization/web-bridge/BO-auth guides. BO changes additionally require DESIGN.md and docs/bo-components.md. Widget: docs/adapter-contract.md, applicable Elixir guidelines, Serena initial instructions and core/frontend memories. Use Serena, Context Mode and bw; validate actual checkout/dependency pins. Read module responsibilities before edits. Immediate unit/integration/property tests precede implementation; new/substantially changed E2E waits for zaq-pi3.17 then zaq-pi3.18. Existing test behavior changes require explicit approval under ZAQ testing policy; never weaken security assertions. Follow each repository validation lifecycle. Missing provider/adapter capabilities must be discovered and tracked before consumers; do not invent unsupported APIs.",
+  "id": "ww-0cz",
+  "labels": [],
+  "priority": 1,
+  "status": "open",
+  "title": "Deliver widget-owned authenticated streaming attachment downloads",
+  "type": "epic",
+  "updated_at": "2026-12-01T17:54:59Z"
+}
