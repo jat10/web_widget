@@ -1,7 +1,9 @@
 {
   "assignee": "",
   "blocked_by": [],
-  "blocks": [],
+  "blocks": [
+    "ww-0cz.2"
+  ],
   "created": "2026-12-01T17:55:21Z",
   "description": "Functional specifications covered with associated files to edit/add:\nWidget coordination root: inspect ../web_widget and ../web_widget-zaq-pi3 using Serena. Preserve existing dirty trees; current prepared work from ww-m45 implements HTTP fetch(...).blob() and must be reconciled rather than copied blindly. Read counterpart ZAQ contract and bridge issues. Inventory Runtime, Integration.Protocol/Session/Chat, HostAdapter, router/mount/session policies and response/state/UI. Agree plain-map host constructor/sink contract with no ZAQ compile dependency. Keep this gate open until approved shared contract AND ZAQ streaming bridge evidence are available. Read-only inventory/test planning may start immediately; implementation waits.\n\nTests to add before implementation:\nIdentify existing session ownership/revocation/generation tests and file_endpoint_ownership_test expectation changes; get explicit approval for test behavior changes before edits. Define request correlation, native-save auth and slow-stream tests.\n\nBranches/paths validated:\nHTTP request-owned session versus LiveView-owned session; no session copied between processes; root/custom/scoped mount; shared tabs; external package compatibility.\n\nMocking plan:\nNo mocks for contract discovery; external edge only in later tests.\n\nDocumentations to update for both code and docs/ related content:\nRecord handshake/revision and unresolved decisions here. Adapter contract changes belong to implementation after approval.\n\nAction reuse assessment:\nReuse Runtime authentication/session lifecycle, host hooks and Protocol fixed command constructors. Package owns HTTP/browser delivery; ZAQ owns source/message permissions. No new JWT authority, source logic, generic invocation or direct Engine access.\n\nExecution handoff: planning only; no application code, commits, pushes, releases or merges are authorized by creating these tickets. Work in the named repository, preserve existing work, and reread its AGENTS.md. ZAQ: docs/WORKFLOW_AGENT.md, docs/exec-plans/PLAN_STRATEGY.md, docs/action-reuse.md, docs/testing-approach.md, docs/documentation.md, docs/conventions.md, docs/code-quality.md and applicable channels/materialization/web-bridge/BO-auth guides. BO changes additionally require DESIGN.md and docs/bo-components.md. Widget: docs/adapter-contract.md, applicable Elixir guidelines, Serena initial instructions and core/frontend memories. Use Serena, Context Mode and bw; validate actual checkout/dependency pins. Read module responsibilities before edits. Immediate unit/integration/property tests precede implementation; new/substantially changed E2E waits for zaq-pi3.17 then zaq-pi3.18. Existing test behavior changes require explicit approval under ZAQ testing policy; never weaken security assertions. Follow each repository validation lifecycle. Missing provider/adapter capabilities must be discovered and tracked before consumers; do not invent unsupported APIs.",
   "id": "ww-0cz.1",
@@ -11,5 +13,5 @@
   "status": "open",
   "title": "[ww-0cz.1] Reconcile widget stream contract and ZAQ prerequisite",
   "type": "task",
-  "updated_at": "2026-12-01T17:55:22Z"
+  "updated_at": "2026-12-01T17:56:26Z"
 }
