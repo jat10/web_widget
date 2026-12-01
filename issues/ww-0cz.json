@@ -10,11 +10,15 @@
     {
       "text": "Planning validation 2026-12-01: four child issues have required specification/test/reuse sections and ID-prefixed titles; local dependencies are reciprocal and acyclic. Only ww-0cz.1 is a root, for inventory and coordination; it must verify zaq-n3o.1 approval and zaq-n3o.4 evidence before closing. ww-0cz.4 supplies the manually verified handoff to zaq-n3o.5. Existing dirty source/configuration work was preserved. Tracker-only planning; no package code changed, tests run or publication performed.",
       "timestamp": "2026-12-01T17:57:31Z"
+    },
+    {
+      "text": "User-requested reuse-review rerun completed after fixes, on ZAQ working changes versus d1dbe9844 and widget prepared worktree versus42b7ef7 (prior attachment UI work distinguished; PR base f07fa311 separate). Introduced drift fixed: BO command/context/Event construction now reuses BridgeClient.dispatch_command; provider stream Event construction now extends existing Channels.Events standardized builder/router. Actual callers and tests reviewed through input/auth/normalization/source IO/result/presentation. No remaining actionable introduced reuse finding. Retained thin BO and widget POST routes have approved distinct auth boundaries; existing FileController is buffered ingestion/preview, People resource path has deferred People authority, backend widget disconnect has backend signing authority. No forced consolidation across these. Shared package Download.stream reused by BO/widget; Runtime/Protocol/WebBridge/Engine/source/catalog/materialization owners preserved. Detailed review/repro/file map at /tmp/zaq-stream-implementation-handoff.md. Independent parent review still pending; no human UX/E2E or release gate self-approved.",
+      "timestamp": "2026-12-01T19:57:09Z"
     }
   ],
   "priority": 1,
   "status": "open",
   "title": "[ww-0cz] Deliver widget-owned authenticated streaming attachment downloads",
   "type": "epic",
-  "updated_at": "2026-12-01T17:57:31Z"
+  "updated_at": "2026-12-01T19:57:09Z"
 }
