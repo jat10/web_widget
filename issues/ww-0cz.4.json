@@ -9,9 +9,15 @@
   "id": "ww-0cz.4",
   "labels": [],
   "parent": "ww-0cz",
+  "comments": [
+    {
+      "text": "Final package review context:42b7ef71fd43bb62562c05e9f29581e8152a89cb base, prepared prior attachment UI/protocol work preserved in this worktree, extended only for approved stream contract. Reuse review corrected host BridgeClient + Channels.Events drift; package Runtime/Protocol/Session/FramePolicy and existing card/state projection owners reused. Full widget suite372/376: four unchanged DependencyHostTest assertions expect old ExUnit output text, child subprocess exits0; identical4 failures reproduced on untouched ../web_widget base. mix precommit: formatting/Credo clean, blocked by unchanged VerifiedProfile.email?/phone? warnings (ww-e4z says keep unrelated). No expectation weakening. Immutable package publication/pin plus UX/E2E/review/coverage gates remain; no commit/push/release authorized.",
+      "timestamp": "2026-12-01T19:53:05Z"
+    }
+  ],
   "priority": 1,
   "status": "open",
   "title": "[ww-0cz.4] Validate widget streaming compatibility and prepare release handoff",
   "type": "task",
-  "updated_at": "2026-12-01T17:56:26Z"
+  "updated_at": "2026-12-01T19:53:05Z"
 }
