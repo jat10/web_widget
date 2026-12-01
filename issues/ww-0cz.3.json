@@ -18,7 +18,7 @@
     }
   ],
   "priority": 1,
-  "status": "open",
+  "status": "in_progress",
   "title": "[ww-0cz.3] Render attachments and save streamed downloads without whole-file buffering",
   "type": "task",
   "updated_at": "2026-12-01T19:53:05Z"
