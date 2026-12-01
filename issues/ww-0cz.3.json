@@ -11,9 +11,15 @@
   "id": "ww-0cz.3",
   "labels": [],
   "parent": "ww-0cz",
+  "comments": [
+    {
+      "text": "Native save uses existing bootstrap CSRF + latest currentIdentityToken after prerequisite, then same-origin form POST with token/page/CSRF body only. No fetch/blob, token URL, or LiveView credential props. Temporary credential inputs cleared and form removed immediately after submit; cleanup handles self-remove from React Set. Inaccessible/CSP-blocked error target reports safe failure without navigating chat; unchanged FramePolicy. JS19 tests pass, TypeScript/build pass. Temporary transport probes on Chromium/Firefox/WebKit verify65s checksum-identical download survives60s iframe cleanup and nested parent/widget denial yields feedback. These probes are NOT human UX approval/new feature E2E; zaq-pi3.17/.18 remain open.",
+      "timestamp": "2026-12-01T19:53:05Z"
+    }
+  ],
   "priority": 1,
   "status": "open",
   "title": "[ww-0cz.3] Render attachments and save streamed downloads without whole-file buffering",
   "type": "task",
-  "updated_at": "2026-12-01T17:56:26Z"
+  "updated_at": "2026-12-01T19:53:05Z"
 }
