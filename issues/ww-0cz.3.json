@@ -15,11 +15,15 @@
     {
       "text": "Native save uses existing bootstrap CSRF + latest currentIdentityToken after prerequisite, then same-origin form POST with token/page/CSRF body only. No fetch/blob, token URL, or LiveView credential props. Temporary credential inputs cleared and form removed immediately after submit; cleanup handles self-remove from React Set. Inaccessible/CSP-blocked error target reports safe failure without navigating chat; unchanged FramePolicy. JS19 tests pass, TypeScript/build pass. Temporary transport probes on Chromium/Firefox/WebKit verify65s checksum-identical download survives60s iframe cleanup and nested parent/widget denial yields feedback. These probes are NOT human UX approval/new feature E2E; zaq-pi3.17/.18 remain open.",
       "timestamp": "2026-12-01T19:53:05Z"
+    },
+    {
+      "text": "User explicitly requests matching previewable file cards and count-aware horizontal strip after BO. Reused existing DeliveredAttachments/DeliveredFile, local ActivityIcon/CSS tokens/localization and native POST helper. No existing modal package primitive exists; native dialog adds keyboard focus/Escape/close without dependency. Preview iframe posts current proof/page/CSRF to same scoped authorized route; actual MIME allowlist includes safe plain/markdown-as-plain, images/PDF, rejects HTML/SVG. Scoped FramePolicy adds self only for nested preview POST while retaining every configured parent ancestor. Default streamed download unchanged. Count1-3 fills available row; count4+ uses3-column basis/overflow, compact/truncated content on narrow containers, accessible full names. Assets build and21 client tests passed; transport/CSP/browser preview/close-reopen/geometry validation ongoing. Human consolidated E2E gate remains; temporary browser fixture only.",
+      "timestamp": "2026-12-02T19:02:57Z"
     }
   ],
   "priority": 1,
   "status": "in_progress",
   "title": "[ww-0cz.3] Render attachments and save streamed downloads without whole-file buffering",
   "type": "task",
-  "updated_at": "2026-12-01T19:53:05Z"
+  "updated_at": "2026-12-02T19:02:57Z"
 }
