@@ -1,5 +1,5 @@
 {
-  "assignee": "",
+  "assignee": "Jad",
   "blocked_by": [],
   "blocks": [],
   "created": "2026-12-03T19:36:22Z",
@@ -7,8 +7,8 @@
   "id": "ww-zk5",
   "labels": [],
   "priority": 2,
-  "status": "open",
+  "status": "in_progress",
   "title": "Expand attachments inline with count control, MIME icons and card downloads",
   "type": "task",
-  "updated_at": "2026-12-03T19:36:22Z"
+  "updated_at": "2026-12-03T19:37:29Z"
 }
