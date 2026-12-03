@@ -2,6 +2,7 @@
   "assignee": "Jad",
   "blocked_by": [],
   "blocks": [],
+  "closed_at": "2026-12-03T19:44:05Z",
   "created": "2026-12-03T19:36:22Z",
   "description": "User requests only +N beside the three files on the same line; it expands the same in-place grid to 3 columns and 2 visible rows with scrolling, no popup. Also use assistant-ui MIME-aware icons and restore download action within each card. Preserve authenticated previews/downloads, library presentation and existing working changes; verify assets served by the actual local ZAQ host.",
   "id": "ww-zk5",
@@ -13,8 +14,8 @@
     }
   ],
   "priority": 2,
-  "status": "in_progress",
+  "status": "closed",
   "title": "Expand attachments inline with count control, MIME icons and card downloads",
   "type": "task",
-  "updated_at": "2026-12-03T19:44:04Z"
+  "updated_at": "2026-12-03T19:44:05Z"
 }
