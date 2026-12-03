@@ -1,0 +1,14 @@
+{
+  "assignee": "",
+  "blocked_by": [],
+  "blocks": [],
+  "created": "2026-12-03T19:30:22Z",
+  "description": "User specifies 3 columns by 1 row inline and More opens a 3-column by 2-visible-row drawer with vertical scrolling. Retain supplied assistant-ui MessageAttachments and preview dialog/authenticated content. Preserve active working changes and build/verify actual host served assets. Root cause of invisible changes was separate ZAQ Git dependency; user requested local Mix dependency and host now serves matching local bundle.",
+  "id": "ww-3sx",
+  "labels": [],
+  "priority": 2,
+  "status": "open",
+  "title": "Restore three inline files and a three-by-two scrollable drawer",
+  "type": "task",
+  "updated_at": "2026-12-03T19:30:22Z"
+}
