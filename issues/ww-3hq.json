@@ -1,5 +1,5 @@
 {
-  "assignee": "",
+  "assignee": "Jad",
   "blocked_by": [],
   "blocks": [],
   "created": "2026-12-03T17:54:10Z",
@@ -7,8 +7,8 @@
   "id": "ww-3hq",
   "labels": [],
   "priority": 2,
-  "status": "open",
+  "status": "in_progress",
   "title": "[PR6] Reuse widget attachment icons and add fixed-card attachment drawer",
   "type": "task",
-  "updated_at": "2026-12-03T17:54:10Z"
+  "updated_at": "2026-12-03T17:55:17Z"
 }
