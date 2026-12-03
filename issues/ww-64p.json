@@ -1,5 +1,5 @@
 {
-  "assignee": "",
+  "assignee": "Jad",
   "blocked_by": [],
   "blocks": [],
   "created": "2026-12-03T18:53:28Z",
@@ -7,8 +7,8 @@
   "id": "ww-64p",
   "labels": [],
   "priority": 2,
-  "status": "open",
+  "status": "in_progress",
   "title": "Reuse assistant-ui file presentation for delivered attachments",
   "type": "task",
-  "updated_at": "2026-12-03T18:53:28Z"
+  "updated_at": "2026-12-03T18:53:37Z"
 }
