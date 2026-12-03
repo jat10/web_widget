@@ -18,11 +18,15 @@
     {
       "text": "User clarified the intended result is the actual assistant-ui file and preview UI, not our custom cards containing a few reused slots. Superseding the initial presentation-only approach: install assistant-ui MessageAttachments with its supplied default layout/surfaces/icons, remove custom fixed-card grid/overflow drawer, preserve all descriptors in order. Updated contract decision before implementation. Asked about the preview boundary because stock assistant-ui image preview expects URLs and has no PDF/Office renderer; native POST files cannot be passed to it directly without changing transport.",
       "timestamp": "2026-12-03T19:06:51Z"
+    },
+    {
+      "text": "Completed the clarified UI replacement: assistant-ui MessageAttachments now renders the complete ordered file list using its own supplied rows, icons and surfaces; removed custom card grid, badges and overflow drawer. assistant-ui AttachmentPreviewDialog presentation uses its shadcn/Radix primitives, adapted with controlled/localized labels and authenticated iframe content/footer slots as selected by the user. Portal stays inside widget theme; ref-driven frame setup waits for portal mount; close focus explicitly returns to the selected file, including Safari; initial focus stays on dialog close so Escape can cancel pending auth. Download denial feedback is visible inside the modal. No transport changes. mix assets.build and all 24 unit tests pass. All 15 new browser tests pass across Chromium/Firefox/WebKit (ordered list, narrow width, private POST preview, switching files, close/CSRF cancellation, focus, dark theme and native POST download). A minimal WebKit probe proved route.fulfill cannot emit native download events; test downloads now use a real ephemeral HTTP server instead. Earlier broad widget/themes/locales check had 65/66 plus a successful focused Firefox retry. Working tree delivery, no commit; existing unrelated changes retained. Review screenshots: /tmp/ww-64p-files.png and /tmp/ww-64p-preview.png.",
+      "timestamp": "2026-12-03T19:22:13Z"
     }
   ],
   "priority": 2,
   "status": "in_progress",
   "title": "Reuse assistant-ui file presentation for delivered attachments",
   "type": "task",
-  "updated_at": "2026-12-03T19:06:51Z"
+  "updated_at": "2026-12-03T19:22:13Z"
 }
