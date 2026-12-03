@@ -2,6 +2,7 @@
   "assignee": "Jad",
   "blocked_by": [],
   "blocks": [],
+  "closed_at": "2026-12-03T19:22:13Z",
   "created": "2026-12-03T18:53:28Z",
   "description": "Integrate assistant-ui file/attachment components with LiveView-owned delivered files. Preserve authenticated streaming, document preview, fixed-card overflow drawer, localization and existing working changes. Validate frontend build and focused attachment journeys.",
   "id": "ww-64p",
@@ -25,7 +26,7 @@
     }
   ],
   "priority": 2,
-  "status": "in_progress",
+  "status": "closed",
   "title": "Reuse assistant-ui file presentation for delivered attachments",
   "type": "task",
   "updated_at": "2026-12-03T19:22:13Z"
