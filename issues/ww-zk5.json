@@ -11,11 +11,15 @@
     {
       "text": "Completed all user clarifications: only +N is visible beside the three inline cards on the same line; it toggles an in-place grid without any attachment popup. Expanded viewport shows two complete rows plus 50% of the third row as a scrolling cue, starts at row one each time and scrolls the full ordered set. Card icons reuse assistant-ui File.Icon selected by MIME, with an icon fallback instead of an empty image swatch. Each card now has a separate Download button (not nested inside the preview button), retaining authenticated native POST delivery and unavailable/busy state. Retained assistant-ui MessageAttachments presentation and preview dialog. Updated contract before implementation. Build and all 24 unit checks pass. All 18 browser checks pass across Chromium/Firefox/WebKit, proving same-line count, no popup, 6 full+3 half-visible items, scroll reset, scroll to file 16, previews, cancellation, focus, dark theme, and card/modal downloads. A focused geometry rerun captured desktop/mobile screenshots; visually checked both. Actual localhost:4000 JS/CSS/app.css all return 200 with SHA-256 identical to local built assets. Screenshots: /tmp/ww-zk5-inline.png, /tmp/ww-zk5-expanded.png, /tmp/ww-zk5-expanded-mobile.png, /tmp/ww-zk5-preview.png. Source diff whitespace check passes. No commit; existing working changes preserved.",
       "timestamp": "2026-12-03T19:44:04Z"
+    },
+    {
+      "text": "User authorized commit and push. Committed widget UI, localization, library source/licenses, regression tests, contract and built assets as 37aaf19 (feat: reuse assistant-ui attachments with inline expansion). Pushed origin/zaq-pi3/widget-file-delivery. Local ZAQ development path dependency remains an uncommitted host-only configuration change.",
+      "timestamp": "2026-12-03T20:10:46Z"
     }
   ],
   "priority": 2,
   "status": "closed",
   "title": "Expand attachments inline with count control, MIME icons and card downloads",
   "type": "task",
-  "updated_at": "2026-12-03T19:44:05Z"
+  "updated_at": "2026-12-03T20:10:46Z"
 }
