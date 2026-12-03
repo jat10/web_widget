@@ -14,11 +14,15 @@
     {
       "text": "Implemented manually installed upstream assistant-ui File presentation slots with MIT notice and standard styling/icon utilities. Existing widget actions, native MIME badges, current auth/POST flow and modal/drawer are preserved. 25/25 unit tests pass, including MIME icons, compact/unknown/zero sizes, unavailable file controls and no file URL exposure. mix assets.build passes (existing VerifiedProfile warnings). A temporary Chromium probe passed 760px/390px fixed-card geometry, no overflow, 16-file four-column drawer, nested preview close and trigger focus restoration; screenshot /tmp/ww-64p-drawer.png. Browser regression suites remain running.",
       "timestamp": "2026-12-03T19:01:52Z"
+    },
+    {
+      "text": "User clarified the intended result is the actual assistant-ui file and preview UI, not our custom cards containing a few reused slots. Superseding the initial presentation-only approach: install assistant-ui MessageAttachments with its supplied default layout/surfaces/icons, remove custom fixed-card grid/overflow drawer, preserve all descriptors in order. Updated contract decision before implementation. Asked about the preview boundary because stock assistant-ui image preview expects URLs and has no PDF/Office renderer; native POST files cannot be passed to it directly without changing transport.",
+      "timestamp": "2026-12-03T19:06:51Z"
     }
   ],
   "priority": 2,
   "status": "in_progress",
   "title": "Reuse assistant-ui file presentation for delivered attachments",
   "type": "task",
-  "updated_at": "2026-12-03T19:01:52Z"
+  "updated_at": "2026-12-03T19:06:51Z"
 }
