@@ -6,9 +6,15 @@
   "description": "ZAQ zaq-pi3.23/.25 authorized scope. Work in web_widget-zaq-pi3 at 7766fa4; preserve host auth and protocol descriptor keys, use existing DeliveredFile cards, AttachmentIcon and native dialog pattern. Keep 1-3 cards inline, 30% width; 4+ in 3-column drawer, at most 3 visible 120px rows with vertical scrolling. Add regression tests to existing delivered-file unit file, typecheck/build and targeted package checks. Keep UX approval and new E2E authoring gated by ZAQ zaq-pi3.17 -\u003e .18. No new production module without user approval, no commits/push/publication or deps checkout edits. Track required dependency pin adoption after authorized publication.",
   "id": "ww-3hq",
   "labels": [],
+  "comments": [
+    {
+      "text": "Implemented in existing modules/components only: DeliveredAttachments reuses DeliveredFile and native dialog lifecycle, native-MIME AttachmentIcon labels, 3 x 30% grid with vertical row cap and localized close labels. New component SSR cases execute the actual TSX presentation slice with real React and assistant-ui runtime; only localization/session context is supplied by the test harness. Both new regressions failed before implementation; all 23 Node unit tests and TypeScript/Vite builds pass. Built package assets updated in owning repository. No host authorization/protocol/HTTP route changes. Browser inspection and package checks pending; publication/pinning remains unauthorized.",
+      "timestamp": "2026-12-03T17:57:29Z"
+    }
+  ],
   "priority": 2,
   "status": "in_progress",
   "title": "[PR6] Reuse widget attachment icons and add fixed-card attachment drawer",
   "type": "task",
-  "updated_at": "2026-12-03T17:55:17Z"
+  "updated_at": "2026-12-03T17:57:29Z"
 }
