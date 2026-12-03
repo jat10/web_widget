@@ -6,9 +6,15 @@
   "description": "Integrate assistant-ui file/attachment components with LiveView-owned delivered files. Preserve authenticated streaming, document preview, fixed-card overflow drawer, localization and existing working changes. Validate frontend build and focused attachment journeys.",
   "id": "ww-64p",
   "labels": [],
+  "comments": [
+    {
+      "text": "Boundary check: assistant-ui MessagePrimitive.Attachments explicitly returns no items for assistant messages in installed 0.15.23. Delivered file descriptors remain owned by LiveView; React metadata feeds custom authenticated POST actions. Reuse the upstream File element's standalone presentation parts (Root/Icon/Name/Size), manually installed and themed with widget tokens. Retain native document preview and overflow drawer because upstream file Download expects GET URLs/base64 and its attachment preview is for uploaded images. Existing SSR presentation tests cover count/order/full accessible names; extend them for MIME icons, sizes and unavailable files, then run build and browser regression suite.",
+      "timestamp": "2026-12-03T18:55:13Z"
+    }
+  ],
   "priority": 2,
   "status": "in_progress",
   "title": "Reuse assistant-ui file presentation for delivered attachments",
   "type": "task",
-  "updated_at": "2026-12-03T18:53:37Z"
+  "updated_at": "2026-12-03T18:55:13Z"
 }
