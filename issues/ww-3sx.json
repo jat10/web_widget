@@ -6,9 +6,15 @@
   "description": "User specifies 3 columns by 1 row inline and More opens a 3-column by 2-visible-row drawer with vertical scrolling. Retain supplied assistant-ui MessageAttachments and preview dialog/authenticated content. Preserve active working changes and build/verify actual host served assets. Root cause of invisible changes was separate ZAQ Git dependency; user requested local Mix dependency and host now serves matching local bundle.",
   "id": "ww-3sx",
   "labels": [],
+  "comments": [
+    {
+      "text": "Restored the exact requested attachment layout while retaining assistant-ui MessageAttachments and preview UI: three inline columns/one row; More opens a shadcn/Radix drawer with three columns and exactly two visible rows; the complete ordered set scrolls vertically. Nested authenticated previews, cancellation, focus restoration and downloads remain functional. Updated adapter contract before changing layout. mix assets.build and 24/24 unit tests pass. All 15 browser tests pass across Chromium/Firefox/WebKit, including measured three-column inline geometry, six visible drawer items, scrolling to file 16, drawer/preview focus, cancellation, dark theme and native downloads. Verified actual localhost:4000 /channels/web_widget/assets web-widget.js, web-widget.css and app.css each return 200 and SHA-256 match this local checkout after the user-requested ZAQ Mix path change (tracked zaq-wxd). Test screenshots: /tmp/ww-3sx-inline.png, /tmp/ww-3sx-drawer.png, /tmp/ww-3sx-preview.png. Working-tree delivery only, no commit.",
+      "timestamp": "2026-12-03T19:34:36Z"
+    }
+  ],
   "priority": 2,
   "status": "in_progress",
   "title": "Restore three inline files and a three-by-two scrollable drawer",
   "type": "task",
-  "updated_at": "2026-12-03T19:31:39Z"
+  "updated_at": "2026-12-03T19:34:36Z"
 }
