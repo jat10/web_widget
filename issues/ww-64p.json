@@ -10,11 +10,15 @@
     {
       "text": "Boundary check: assistant-ui MessagePrimitive.Attachments explicitly returns no items for assistant messages in installed 0.15.23. Delivered file descriptors remain owned by LiveView; React metadata feeds custom authenticated POST actions. Reuse the upstream File element's standalone presentation parts (Root/Icon/Name/Size), manually installed and themed with widget tokens. Retain native document preview and overflow drawer because upstream file Download expects GET URLs/base64 and its attachment preview is for uploaded images. Existing SSR presentation tests cover count/order/full accessible names; extend them for MIME icons, sizes and unavailable files, then run build and browser regression suite.",
       "timestamp": "2026-12-03T18:55:13Z"
+    },
+    {
+      "text": "Implemented manually installed upstream assistant-ui File presentation slots with MIT notice and standard styling/icon utilities. Existing widget actions, native MIME badges, current auth/POST flow and modal/drawer are preserved. 25/25 unit tests pass, including MIME icons, compact/unknown/zero sizes, unavailable file controls and no file URL exposure. mix assets.build passes (existing VerifiedProfile warnings). A temporary Chromium probe passed 760px/390px fixed-card geometry, no overflow, 16-file four-column drawer, nested preview close and trigger focus restoration; screenshot /tmp/ww-64p-drawer.png. Browser regression suites remain running.",
+      "timestamp": "2026-12-03T19:01:52Z"
     }
   ],
   "priority": 2,
   "status": "in_progress",
   "title": "Reuse assistant-ui file presentation for delivered attachments",
   "type": "task",
-  "updated_at": "2026-12-03T18:55:13Z"
+  "updated_at": "2026-12-03T19:01:52Z"
 }
