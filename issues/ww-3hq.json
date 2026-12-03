@@ -18,11 +18,15 @@
     {
       "text": "Browser inspection found native dialog Tab could leave the controls via browser chrome at the last button. Added an explicit first/last keyboard focus wrap inside the existing DeliveredAttachments component, ignoring events from nested preview dialogs. No new module. Revalidating browser focus/close/nesting and current source assets.",
       "timestamp": "2026-12-03T18:27:12Z"
+    },
+    {
+      "text": "Final user-directed layout: first FOUR files inline, remaining count +N control beside them on same line, full-height drawer with FOUR columns and normal vertical overflow. Prior first-three/three-column/30% constraints superseded. Inline narrow widths use two columns for four visible files; drawer stays four columns with compact wrapped type/size above separate fixed download controls. No new module or protocol/auth changes.",
+      "timestamp": "2026-12-03T18:34:06Z"
     }
   ],
   "priority": 2,
   "status": "in_progress",
   "title": "[PR6] Reuse widget attachment icons and add fixed-card attachment drawer",
   "type": "task",
-  "updated_at": "2026-12-03T18:27:12Z"
+  "updated_at": "2026-12-03T18:34:06Z"
 }
