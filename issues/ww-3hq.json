@@ -14,11 +14,15 @@
     {
       "text": "User correction supersedes initial row-cap specification: first three files remain inline; More files opens all files in full-height drawer; remove three-row cap and use ordinary body scrolling. Three columns and 30% widths remain. Source/tests/docs updated accordingly. Linked ZAQ zaq-pi3.25/.17/.18 retain review gates.",
       "timestamp": "2026-12-03T18:04:13Z"
+    },
+    {
+      "text": "Browser inspection found native dialog Tab could leave the controls via browser chrome at the last button. Added an explicit first/last keyboard focus wrap inside the existing DeliveredAttachments component, ignoring events from nested preview dialogs. No new module. Revalidating browser focus/close/nesting and current source assets.",
+      "timestamp": "2026-12-03T18:27:12Z"
     }
   ],
   "priority": 2,
   "status": "in_progress",
   "title": "[PR6] Reuse widget attachment icons and add fixed-card attachment drawer",
   "type": "task",
-  "updated_at": "2026-12-03T18:04:13Z"
+  "updated_at": "2026-12-03T18:27:12Z"
 }
