@@ -26,11 +26,15 @@
     {
       "text": "FINAL USER CLARIFICATION: THREE inline files, same-row ⋯ +N remaining-count control, FOUR-column full-height drawer with all files and normal overflow. Prior first-four-inline direction superseded. Updated existing components/new task cases; no module, protocol or auth changes.",
       "timestamp": "2026-12-03T18:35:45Z"
+    },
+    {
+      "text": "Follow-up UX: add a directional expand/collapse icon to the +N delivered-file toggle and validate the existing inline attachment behavior.",
+      "timestamp": "2026-12-05T13:42:03Z"
     }
   ],
   "priority": 2,
   "status": "in_progress",
   "title": "[PR6] Reuse widget attachment icons and add fixed-card attachment drawer",
   "type": "task",
-  "updated_at": "2026-12-03T18:35:45Z"
+  "updated_at": "2026-12-05T13:42:03Z"
 }
