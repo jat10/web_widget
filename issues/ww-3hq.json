@@ -30,11 +30,15 @@
     {
       "text": "Follow-up UX: add a directional expand/collapse icon to the +N delivered-file toggle and validate the existing inline attachment behavior.",
       "timestamp": "2026-12-05T13:42:03Z"
+    },
+    {
+      "text": "Implemented follow-up: +N now includes Lucide chevron down when collapsed and chevron up when expanded. Kept file count and aria-expanded; icons are decorative. Validated 24 unit tests, production asset build, and Chromium expansion/collapse at 760px and 390px widths.",
+      "timestamp": "2026-12-05T13:43:01Z"
     }
   ],
   "priority": 2,
   "status": "in_progress",
   "title": "[PR6] Reuse widget attachment icons and add fixed-card attachment drawer",
   "type": "task",
-  "updated_at": "2026-12-05T13:42:03Z"
+  "updated_at": "2026-12-05T13:43:01Z"
 }
